@@ -1,11 +1,11 @@
 # 01
 - name:Nexus-Terminal
-- version:R1.3.2.0
+- version:R1.3.3.0
 - introduce_zh_cn:Nexus Terminal 是一款轻量级终端辅助工具，无需繁琐的命令参数记忆，通过交互式菜单或简洁的命令行调用，即可快速完成隧道建立、端口管理、文件下载、HTTP 服务启动等日常开发操作。
 - introduce_en_us:Nexus Terminal is a lightweight terminal assistant. No need to memorize complex command parameters — use the interactive menu or concise CLI calls to quickly set up tunnels, manage ports, download files, start HTTP servers, and handle other everyday development tasks.
 - webp:https://lisseldee.github.io/assets/images/webp/6-1.webp
-- win_download_zh:https://gitee.com/Lisselde_E/Nexus-Terminal/releases/download/R1.3.2.0/NT.exe
-- win_download_en:https://github.com/LisseldeE/Nexus-Terminal/releases/download/R1.3.2.0/NT.exe
-- win_sha256:6331a904b8c8c077892421865a7389fd037dc5c15a420ecd7a3babb2d9fce15a
+- win_download_zh:https://gitee.com/Lisselde_E/Nexus-Terminal/releases/download/R1.3.3.0/NT.exe
+- win_download_en:https://github.com/LisseldeE/Nexus-Terminal/releases/download/R1.3.3.0/NT.exe
+- win_sha256:4c00e56f0592098c7be9da576471a32b87b96903d868958b2ec913ba47f2d938
 - install_way:replace
 - install_path:"C:\Windows\System32\"
